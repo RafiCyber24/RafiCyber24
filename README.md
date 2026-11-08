@@ -10,7 +10,7 @@ I’m a final year cybersecurity student at Nottingham Trent University with han
 
 #### 🔍 **What I’m Looking For**
 
-- Cybersecurity Roles: Seeking opportunities as a Junior Cyber Security Analyst, SOC Analyst (Tier 1&2), Junior Penetration Tester, Information Security Analyst, IT Security Analyst, or Junior Digital Forensics Analyst.
+- Cybersecurity Roles: Seeking opportunities in Junior Cyber Security Analyst, SOC Analyst (Tier 1&2), Junior Penetration Tester, Information Security Analyst, IT Security Analyst, or Junior Digital Forensics Analyst.
 
 Feel free to explore my projects. Down below⬇️
 
