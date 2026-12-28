@@ -85,7 +85,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 
 ---
 
-## Featured Cybersecurity Projects
+## Project Experience
 
 ### 1. Python PCAP Threat Detection and Analysis Toolkit
 
