@@ -23,6 +23,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 - Create and work with SIEM queries and dashboards.
 - Explore security incidents and investigate relevant event information.
 - Understand security monitoring, threat detection and incident investigation workflows.
+- MITRE D3FEND framework
 
 ### Vulnerability Assessment and Security Testing
 - Use Nmap for network discovery and scanning.
