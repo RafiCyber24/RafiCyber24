@@ -31,6 +31,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 - Work with Metasploit in security testing environments.
 - Identify potential security weaknesses and interpret assessment findings.
 - Understand vulnerability assessment and penetration-testing workflows.
+- To be continuned
 
 ### Digital Forensics and Investigation
 - Use Autopsy to examine disk image files.
@@ -38,6 +39,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 - Explore digital evidence and file-system information.
 - Understand the importance of evidence preservation and systematic investigation.
 - Develop an interest in digital forensics and incident investigation.
+- Expanding knowledge on ACPO and ISO 27037 principles. 
 
 ### Active Directory and Microsoft Security
 - Practical lab experience with Active Directory.
@@ -167,7 +169,7 @@ Completed an information security management case study examining data breaches 
 
 ### IT Support Student Placement – YSD Consulting
 
-**October 2025 – [Confirm end date]**
+**October 2025 – Auguest 2026**
 
 Worked in an entry-level IT support placement, supporting basic IT troubleshooting and end-user technical issues.
 
@@ -221,17 +223,12 @@ I am open to graduate, junior and suitable analyst opportunities, including SOC 
 
 ## Career Vision
 
-My ambition is to build a long-term career in cybersecurity, progressing towards senior security leadership and ultimately a Chief Information Security Officer (CISO) position.
+My ambition is to build a long-term career in cybersecurity, progressing towards senior security leadership and ultimately a Chief Information Security Officer (CISO) position. I am particularly interested in understanding how organisations identify, manage and respond to cyber threats, strengthen their security infrastructure, manage information security risks and build effective security operations.
 
-I am particularly interested in understanding how organisations identify, manage and respond to cyber threats, strengthen their security infrastructure, manage information security risks and build effective security operations.
-
-I aim to continue developing both my technical investigation capabilities and my understanding of organisational security, risk management and security strategy.
 
 ---
 
 ## Currently Developing
-
-I believe cybersecurity requires continuous learning and practical development.
 
 My ongoing interests include:
 
@@ -250,6 +247,3 @@ My ongoing interests include:
 
 - **GitHub:** https://github.com/RafiCyber24
 - **LinkedIn:** [https://www.linkedin.com/in/r-rafi-cybersecurity]
-- **Email:** [Add your professional email]
-
-I am always interested in connecting with cybersecurity professionals, security teams and organisations working to improve their security capabilities.
