@@ -249,7 +249,7 @@ My ongoing interests include:
 ## Connect With Me
 
 - **GitHub:** https://github.com/RafiCyber24
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** [https://www.linkedin.com/in/r-rafi-cybersecurity]
 - **Email:** [Add your professional email]
 
 I am always interested in connecting with cybersecurity professionals, security teams and organisations working to improve their security capabilities.
