@@ -54,7 +54,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 - Analyse network traffic using Wireshark.
 - Understand TCP/IP, DNS and DHCP.
 - Examine packet captures and network communication.
-- Work with Cisco Packet Tracer.
+- Enterprise network design with Cisco Packet Tracer.
 - Configure and explore VLANs, trunking and inter-VLAN routing in network labs.
 - Understand enterprise network architecture and routing fundamentals.
 
