@@ -36,6 +36,7 @@ My long-term ambition is to develop into a senior cybersecurity and information 
 
 ### Digital Forensics and Investigation
 - Use Autopsy to examine disk image files.
+- Memory Forensics with Volatility.
 - Perform forensic examination and information gathering.
 - Explore digital evidence and file-system information.
 - Understand the importance of evidence preservation and systematic investigation.
